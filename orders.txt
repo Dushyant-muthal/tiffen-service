@@ -1,0 +1,62 @@
+
+Name: DJ 
+Phone: 98363575
+Dish: Paneer Curry
+Date: 7/29/2025, 9:04:39 PM
+------------------------
+Name: karthik
+Phone: 937404853
+Dish: Dal Tadka
+Date: 7/29/2025, 9:06:18 PM
+------------------------
+Name: DJs
+Phone: 9156077844
+Dish: Roti (2 pcs)
+Date: 7/29/2025, 10:04:31 PM
+------------------------
+Name: soham
+Phone: 9421782109
+Dish: Paneer Curry
+Date: 7/30/2025, 7:28:44 PM
+------------------------
+Name: soham
+Phone: 9847563098
+Dish: Paneer Curry
+Date: 7/30/2025, 7:31:28 PM
+------------------------
+Name: soham
+Phone: 9156077844
+Dish: Paneer Curry
+Date: 7/30/2025, 7:32:30 PM
+------------------------
+Name: sarthak
+Phone: 93746557658
+Dish: Paneer Curry
+Date: 7/30/2025, 7:42:04 PM
+------------------------
+Name: dushyanta  
+Phone: 948574555
+Dish: Paneer Curry
+Date: 7/30/2025, 9:43:44 PM
+------------------------
+Name: fh
+Phone: 2356
+Dish: Paneer Curry
+Date: 8/2/2025, 10:42:46 AM
+------------------------Name: mayank more , Phone: 1234567890, Item: undefined
+Name: mayank more , Phone: 1234567890, Item: undefined
+Name: dusjudjc, Phone: 30935, Item: undefined
+Name: fkgb, Phone: 49506, Item: Paneer Curry
+Name: vv, Phone: 05959065, Item: undefined
+Name: oigj, Phone: 095, Item: undefined
+Name: kfjgnb, Phone: 098u54, Item: undefined
+Name: DJ, Phone: 099876635, Item: undefined
+Name: DJ, Phone: 099876635, Item: undefined
+Name: shoba, Phone: 0e9r8t, Item: undefined
+
+======================
+Name: lkjhb
+Phone: 9845
+Item: undefined
+Date: 8/4/2025, 10:42:22 PM
+======================
